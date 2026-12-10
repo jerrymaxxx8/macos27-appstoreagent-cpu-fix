@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<text x="500.0" y="40" text-anchor="middle" font-size="19" font-weight="600" fill="#1f2328">The weekly App Store reset that never moves on</text>
+<rect x="30" y="150" width="200" height="62" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="130.0" y="176" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">dasd</text>
+<text x="130.0" y="196" text-anchor="middle" font-size="12.5" fill="#57606a">the scheduled time has come</text>
+<rect x="270" y="150" width="200" height="62" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="370.0" y="176" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">appstoreagent</text>
+<text x="370.0" y="196" text-anchor="middle" font-size="12.5" fill="#57606a">runs ArcadeResetPO</text>
+<rect x="510" y="150" width="200" height="62" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="610.0" y="176" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Next weekStart</text>
+<text x="610.0" y="196" text-anchor="middle" font-size="12.5" fill="#57606a">computed and saved</text>
+<line x1="233" y1="181.0" x2="267" y2="181.0" stroke="#57606a" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="473" y1="181.0" x2="507" y2="181.0" stroke="#57606a" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="760" y="80" width="215" height="62" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.5"/>
+<text x="867.5" y="106" text-anchor="middle" font-size="15" font-weight="600" fill="#116329">Normal</text>
+<text x="867.5" y="126" text-anchor="middle" font-size="12.5" fill="#57606a">next Sunday: waits a week</text>
+<rect x="760" y="220" width="215" height="62" rx="8" fill="#ffebe9" stroke="#ff8182" stroke-width="1.5"/>
+<text x="867.5" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="#82071e">macOS 27.0</text>
+<text x="867.5" y="266" text-anchor="middle" font-size="12.5" fill="#57606a">this Sunday 00:00, already past</text>
+<path d="M713,173.0 L757,111.0" stroke="#57606a" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<path d="M713,189.0 L757,251.0" stroke="#cf222e" stroke-width="1.8" fill="none" marker-end="url(#r)"/>
+<path d="M867.5,284 L867.5,322 L130.0,322 L130.0,216" stroke="#cf222e" stroke-width="1.8" fill="none" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<rect x="220.0" y="309" width="560" height="26" rx="6" fill="#ffffff"/>
+<text x="500.0" y="327" text-anchor="middle" font-size="13" font-weight="600" fill="#cf222e">due again at once, so it runs again: thousands of times, dasd ≈ 110% CPU</text>
+<text x="500.0" y="366" text-anchor="middle" font-size="12.5" fill="#57606a">Workaround: write a future date into ArcadePayoutResetDate. Fixed on this Mac in macOS 27.0.1.</text>
+</svg>
